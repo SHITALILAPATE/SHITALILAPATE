@@ -75,7 +75,6 @@ I'm interested in both development and data, and I like experimenting with diffe
 - Data Analytics with Python and SQL
 - Power BI and Data Visualization
 - Machine Learning and Data Science
-- Full Stack Web Development
 - Building practical projects
 
 ---
